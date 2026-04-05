@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.env
+
+# API keys — NEVER commit these
+.env
+*.env
+
+# Output and working files
+output/
+reports/
+output/checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
